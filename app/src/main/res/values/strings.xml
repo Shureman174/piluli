@@ -1,3 +1,67 @@
 <resources>
     <string name="app_name">Piluli</string>
+
+    <!-- Notification channels -->
+    <string name="notification_channel_name">Напоминания о таблетках</string>
+    <string name="notification_channel_description">Ежедневные напоминания о приёме таблеток и днях перерыва</string>
+    <string name="snooze_info_channel_name">Статус отложенного напоминания</string>
+    <string name="snooze_info_channel_description">Короткое подтверждение после откладывания напоминания</string>
+
+    <!-- Notifications -->
+    <string name="notification_pill_title">Время принять таблетку №%1$d</string>
+    <string name="notification_pill_text">В упаковке: %1$d шт. Отметьте приём.</string>
+    <string name="notification_break_title">Перерыв: день %1$d из %2$d</string>
+    <string name="notification_break_text">Сегодня таблетку принимать не нужно. Отметьте день перерыва.</string>
+    <string name="notification_action_take">Принято</string>
+    <string name="notification_action_mark_break">Отметить</string>
+    <string name="notification_action_snooze">Через %1$d мин</string>
+    <string name="notification_action_snooze_custom">Другое время</string>
+    <string name="notification_snooze_input_hint">Через сколько минут?</string>
+    <string name="notification_snoozed_title">Отложено на %1$d мин</string>
+    <string name="notification_snoozed_text">Мы напомним снова</string>
+
+    <!-- Setup screen -->
+    <string name="setup_title_first">Настройка приёма</string>
+    <string name="setup_title_edit">Настройки</string>
+    <string name="setup_pill_count_label">Таблеток в упаковке</string>
+    <string name="setup_current_pill_label">Номер таблетки сегодня</string>
+    <string name="setup_break_days_label">Дней перерыва (0 — без перерыва)</string>
+    <string name="setup_on_break_label">Сейчас идёт перерыв</string>
+    <string name="setup_current_break_day_label">Текущий день перерыва</string>
+    <string name="setup_reminder_time_label">Время напоминания</string>
+    <string name="setup_change_time">Изменить</string>
+    <string name="setup_snooze_minutes_label">Откладывать по умолчанию (мин)</string>
+    <string name="setup_loop_label">Повторять по кругу</string>
+    <string name="setup_notifications_enabled_label">Напоминания включены</string>
+    <string name="setup_save_first">Сохранить и начать</string>
+    <string name="setup_save_edit">Сохранить</string>
+    <string name="setup_cancel">Отмена</string>
+    <string name="setup_time_picker_title">Выберите время</string>
+    <string name="setup_ok">ОК</string>
+
+    <!-- Home screen -->
+    <string name="home_settings_cd">Настройки</string>
+    <string name="home_take_today">Сегодня нужно принять:</string>
+    <string name="home_pill_number">Таблетка №%1$d</string>
+    <string name="home_pack_size">В упаковке: %1$d шт.</string>
+    <string name="home_break_label">Перерыв между упаковками</string>
+    <string name="home_break_day">День %1$d из %2$d</string>
+    <string name="home_break_hint">Сегодня таблетку принимать не нужно.</string>
+    <string name="home_pack_completed_title">Упаковка завершена</string>
+    <string name="home_pack_completed_hint">Повтор по кругу выключен. Когда будете готовы, начните новую упаковку.</string>
+    <string name="home_taken_today">✓ Отмечено на сегодня</string>
+    <string name="home_confirm_pill">Я принял(а) таблетку</string>
+    <string name="home_confirm_break">Отметить день перерыва</string>
+    <string name="home_confirmed_today">Отмечено на сегодня</string>
+    <string name="home_start_new_pack">Начать новую упаковку</string>
+    <string name="home_reminder_info">Напоминание: %1$s • отложить: %2$d мин</string>
+    <string name="home_reminders_off">Напоминания выключены</string>
+    <string name="home_permission_notifications_title">Уведомления запрещены</string>
+    <string name="home_permission_notifications_text">Разрешите уведомления, чтобы получать напоминания о приёме.</string>
+    <string name="home_permission_grant">Разрешить</string>
+    <string name="home_permission_exact_alarm_title">Точные будильники ограничены</string>
+    <string name="home_permission_exact_alarm_text">Напоминания могут приходить с задержкой. Включите точные будильники в настройках.</string>
+    <string name="home_permission_open_settings">Открыть</string>
+    <string name="home_cycle_summary_with_break">Схема: %1$d + %2$d</string>
+    <string name="home_cycle_summary_no_break">Схема: %1$d без перерыва</string>
 </resources>

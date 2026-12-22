@@ -1,6 +1,6 @@
 [versions]
-# Стабильные версии, совместимые с AGP 8.2.2 и compileSdk 34
-agp = "8.2.2"
+# Стабильные версии, совместимые с AGP 8.5.2 и compileSdk 34
+agp = "8.5.2"
 kotlin = "2.0.20"
 compose-plugin = "2.0.20"
 
